@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Quieres ser mi novia</title>
+
+    <!-- Conecta el CSS -->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Librería para que el botón huya -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('.p1').hover(function(){
+                let arriba = Math.random() * 400;
+                let izquierda = Math.random() * 600;
+
+                $(this).css('top', arriba);
+                $(this).css('left', izquierda);
+            });
+        });
+
+        function dijoSi(){
+            document.getElementById('si').style.display = 'block';
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>¿Quieres ser mi novia?</h1>
+
+    <p class="p1">No</p>
+    <p class="p2" onclick="dijoSi()">Sí</p>
+
+    <div id="si">
+        <h2>Sabía que querías 😏</h2>
+    </div>
+
+</body>
+</html>
